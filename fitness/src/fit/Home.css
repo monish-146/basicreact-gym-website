@@ -1,0 +1,17 @@
+.hero {
+  height: 100vh;
+  background: url('./images/gym.jpg') no-repeat center/cover;
+}
+
+.overlay {
+  text-align: center;
+  color: whitesmoke;
+  padding-top: 200px;
+}
+.fitness-title {
+  font-size: 60px;
+  font-weight: bold;
+  color:green;
+  text-shadow: 2px 2px 10px black;
+}
+

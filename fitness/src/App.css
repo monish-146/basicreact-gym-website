@@ -1,0 +1,44 @@
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 20px;
+  background: black;
+  color: white;
+}
+
+/* Logo container */
+.logo-box {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/* Circle logo */
+.logo {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+
+  background: url('./fit/images/logo.jpg') no-repeat center;
+  background-size: cover;
+}
+
+/* Text next to logo */
+.logo-text {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+/* Right side links */
+.nav-links {
+  display: flex;
+  list-style: none;
+  gap: 25px;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+}
